@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 
 #### Needs
 You need only once instance of something rather than many instances with no differences between them.<br>

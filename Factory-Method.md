@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 # Factory Method
 A creational pattern that uses factory methods to deal with the problem of creating objects without having to specify the exact class of the object that will be created. *From https://en.wikipedia.org/wiki/Factory_method_pattern* <br>
 

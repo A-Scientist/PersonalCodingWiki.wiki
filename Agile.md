@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Home)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Home)
 # Agile
 
 ```

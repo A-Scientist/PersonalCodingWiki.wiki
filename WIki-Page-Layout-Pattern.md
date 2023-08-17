@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/GIT)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/GIT)
 # Wiki Page Layout, Terms, and Icons 
 This page lays out the general layout as well as terms and icons needed to the content of wiki pages.<br>
 Pages are split into sections, of which there are large and small sections.<br>

@@ -1,4 +1,4 @@
-[<-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/GIT)<br>
+[<-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/GIT)<br>
 # Wiki MarkDown Syntax
 Syntax for .md files for creating wiki pages such as this.<br> 
 

@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Ruby)<br>
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Ruby)<br>
 Under Construction<br>
 
 # Ruby Data Structures

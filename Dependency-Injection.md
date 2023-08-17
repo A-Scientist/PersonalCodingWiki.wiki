@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 # Dependency Injection
 The practice of separating the construction of objects and the using of objects. The convention is that an object should know how to receive functionality and use functionality but not how to make its own functionality.<br>
 

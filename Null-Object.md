@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 
 #### Needs
 I need to represent the absence of a value in order to avoid excessive checks for the "null" or the "end" of a structure.<br>

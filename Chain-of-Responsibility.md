@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 
 #### Need
 I need to talk to an object(A), but in the case that A needs to pass work on to other objects, there needs to be a list of A, B, C, D, E, and so on. 

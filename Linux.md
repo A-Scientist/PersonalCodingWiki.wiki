@@ -1,5 +1,5 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki)
 
 # Linux
 
-### [Command Line Syntax](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Linux-Command-Line-Syntax)
+### [Command Line Syntax](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Linux-Command-Line-Syntax)

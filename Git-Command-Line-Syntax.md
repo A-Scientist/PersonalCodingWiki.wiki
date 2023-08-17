@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/GIT)<br>
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/GIT)<br>
 **Page is Subject to Frequent Updates**<br>
 
 # Git Command Line Syntax

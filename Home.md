@@ -1,14 +1,14 @@
 # Sections
 For me, type gitwikinew when creating a new page to insert a new wiki page template.<br>
 
-### [GIT](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/GIT)
+### [GIT](http://github.com/A-Scientist/PersonalCodingWiki/wiki/GIT)
 
-### [Ruby](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Ruby)
+### [Ruby](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Ruby)
 
-### [Linux](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Linux)
+### [Linux](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Linux)
 
-### [Agile](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Agile)
+### [Agile](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Agile)
 
-### [Coding Practices](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Practices)
+### [Coding Practices](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Practices)
 
-### [Midterm study Sheet](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Study-Sheet)
+### [Midterm study Sheet](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Study-Sheet)

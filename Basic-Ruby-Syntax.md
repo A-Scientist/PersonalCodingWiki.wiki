@@ -1,4 +1,4 @@
-[\<\-Back](http://euclid.nmu.edu:3000/ovoisine/CS326/wiki/Ruby)
+[\<\-Back](http://github.com/A-Scientist/PersonalCodingWiki/wiki/Ruby)
 
 # Basic Ruby Syntax
 Ruby is newline terminated language with no indentation requirements, although they should be used to comply with best practice and readability. Whitespace or brackets can be used to separate syntax pieces. For example, `puts ("hello")` is the same as `puts "hello"`<br>
